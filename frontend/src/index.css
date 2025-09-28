@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@import "tailwindcss/preflight"
+
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('/public/fonts/Rubik-VariableFont_wght.ttf') format('truetype-variations');
+  font-weight: 100 900; /* full variable weight range */
+  font-style: normal;
+}
+
+* {
+  font-family: 'Rubik', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.font-450 {
+  font-weight: 450;
+}
+
+.font-350 {
+  font-weight: 350;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans",
+      "Droid Sans", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* background-color: #2b2a29; */
+    /* background-color: #160505; */
+    /* background-color: #322222; */
+    /* background-color: #1E0707; */
+
+    /* background-color: #250808; */
+
+    /* background-color: #2A0B09; */
+
+    /* background-color: #2d1e1e;    */
+
+    background-color: #FFFFFF;
+
+    color: #18181b;
+    overflow-x: hidden;
+  }
+
+  code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+  }
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
